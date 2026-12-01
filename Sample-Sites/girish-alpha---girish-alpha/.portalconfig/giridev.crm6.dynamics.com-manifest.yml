@@ -3,6 +3,24 @@ adx_botconsumer:
   DisplayName: Bot Consumer
   CheckSum: 5353bd2aeb02b86bf758ec813ea6b16b3c411fdf5feeaf6e9716e0eb36a28e47
   IsDeleted: false
+adx_cloudflowconsumer:
+- RecordId: 15507f87-fddf-f111-84e8-7ced8da2641f
+  DisplayName: FLOW-POWERPAGES-SERVERLOGIC
+  CheckSum: 2e30f77cdb210645680b39e8b054ab8479ae3d9b2abbbdaeccf666847325981a
+  IsDeleted: false
+- RecordId: e1af30fe-f5dc-f111-84e7-7c1e522b2811
+  DisplayName: Flow-Delete-Test
+  CheckSum: 7682c82af9d1310333aa50c53a9ff6a7bf8b146473dae87e28e2f3367a74fb25
+  IsDeleted: false
+adx_CloudFlowConsumer_adx_webrole:
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_cloudflowconsumer:15507f87-fddf-f111-84e8-7ced8da2641f:adx_webrole
+  CheckSum: 24793fb680cb85f73fd4a78cb00d2b282b7c2a87187419c54edaebcf9992f528
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_cloudflowconsumer:e1af30fe-f5dc-f111-84e7-7c1e522b2811:adx_webrole
+  CheckSum: e777b3e75e6ddc70d8548d5ae9052436cfd8cb594bbdd16497c194a6b76962f3
+  IsDeleted: false
 adx_contentsnippet:
 - RecordId: 050d3512-d98c-426b-9800-c9de787f3427
   DisplayName: Search/NoResults
@@ -60,7 +78,7 @@ adx_entitylist:
 adx_entitypermission:
 - RecordId: 5ab96fe8-a783-48f6-9ab9-58c1d3d9e67a
   DisplayName: All Contacts
-  CheckSum: 0d1d306f89e9aef587e7fdfb42fd7a2e59fdd2b8e5f8912d7001f555ff6b559e
+  CheckSum: ff54fbeb67b171fbc7895993d9f55605ab83f22991bf7489ab7df083cf019911
   IsDeleted: false
 - RecordId: dc538f81-f0d5-42c3-8c73-3557983acb3f
   DisplayName: All Accounts
@@ -115,41 +133,109 @@ adx_serverlogic:
   DisplayName: beta
   CheckSum: 6230d83b2a05552f5e6c24b15ccfbf73503bcf2397a0e1f92e73bacfaee4d1b3
   IsDeleted: true
+- RecordId: 0c844b79-9fdc-f111-84e7-00224898f0b4
+  DisplayName: sl-logger
+  CheckSum: dc416cadb300e7aa50bb8537203779beeb6b71d6372df28284459d6c971b519e
+  IsDeleted: false
+- RecordId: 2094ee66-e7dc-f111-84e7-00224898f0b4
+  DisplayName: sl-dataverse-customapi
+  CheckSum: 8665c9759acf46e190b69861cad5ef8ee3a7958bd5e904e61cc2626553b81606
+  IsDeleted: false
+- RecordId: 21350e1d-1cdf-f111-84e8-00224898f0b4
+  DisplayName: sl-unboundaction
+  CheckSum: 06673135d3c862db08c0a2a532df65fe871179433e6b602efea9b2f94a280edf
+  IsDeleted: false
 - RecordId: 2b553ebb-40d3-f111-84e8-7c1e522b2811
   DisplayName: delta
   CheckSum: 7ace9db4fc3e329680d567052c62af3bf8e60de60bca8cd6755a19242df96020
   IsDeleted: true
+- RecordId: 2dd6938b-11de-f111-84e7-7c1e522b2811
+  DisplayName: demo-context
+  CheckSum: c37a66e85e5134f42928789e91d54e559d789dbfe3bb9c980b45f9c35f84dd58
+  IsDeleted: false
+- RecordId: 38edc51b-14db-f111-84e7-7c1e522b2811
+  DisplayName: sl-liquid
+  CheckSum: a7004feffcc22439c8dd2d69a9c2a42d3dfa814fc26041fa22e548bc14ba9d35
+  IsDeleted: false
+- RecordId: 3af5e4d7-47dd-f111-84e7-00224898f0b4
+  DisplayName: demo-logger
+  CheckSum: 5bb03e0daffa2b89f4d2745576795e88f99bec5654598ff7f81bf72940152a1b
+  IsDeleted: false
 - RecordId: 4e838caf-6fd2-f111-a05b-00224898f0b4
   DisplayName: sl-userobject
   CheckSum: 14f734afa682ea13b47ce7ae256eed0a27bf76573b4b5e630b0afeae0eeac889
+  IsDeleted: false
+- RecordId: 4f1dec38-15de-f111-84e7-00224898f0b4
+  DisplayName: demo-ev-ss
+  CheckSum: 3e3fda6a8d27c4f7d81bf83725f4e850cbbff9d5540cb325037d08c2b30761a1
   IsDeleted: false
 - RecordId: 59069882-6fd2-f111-a05b-00224898f0b4
   DisplayName: sl-api
   CheckSum: ead1ab0690b13b02e9f4e3b762e0fb9ecfff7e9f66b506468fb74f1db5eac214
   IsDeleted: false
+- RecordId: 5c68b9ef-14df-f111-84e8-00224898f0b4
+  DisplayName: sl-azurefunction
+  CheckSum: a47c187eca8b0020ff1e5d4f830e6d2d0f3c89ed9f71c852b9dd15c6b2665dec
+  IsDeleted: false
 - RecordId: 600749ed-6fd2-f111-a05b-7ced8da2641f
   DisplayName: sl-dataverse
-  CheckSum: c9ad746882f97a0e3062294b652e3d65fdfdfd6f0cda6b1b61434dc575d63cee
+  CheckSum: 9949aa302568a9c425e9dc7362eed37f9d0ea44231a9167a1c0d26b2e22ade6c
   IsDeleted: false
 - RecordId: 66a7a1fd-65d9-f111-84e8-00224898f0b4
   DisplayName: sl-serverobject
-  CheckSum: d926431d9ec0645e98e4257505442e3b233c8bacd75a69fed070a53882c873ed
+  CheckSum: 8bea4d263d3af2689a1faebfc24091c51f8c5681619a6a7fbdb2ef3f677e9c08
+  IsDeleted: false
+- RecordId: 843aaf34-d1df-f111-84e8-7c1e522b2811
+  DisplayName: demo-azurefunction
+  CheckSum: 4cf0f36995516156f35554da06a50a66d352959b9ab0754f8e23c5136dc3ce5b
+  IsDeleted: false
+- RecordId: 87f88df2-9fdf-f111-84e8-00224898f0b4
+  DisplayName: test2
+  CheckSum: be2bdd8b7c0bfb3837ace30a91f1308aa95db0ae3319678728bc19363bd250e3
+  IsDeleted: false
+- RecordId: 89161a87-f4dc-f111-84e7-7ced8da2641f
+  DisplayName: sl-cloudflow
+  CheckSum: 5ca698fa37afdc779b22919da359321c9aae00649da611267f96b1272e692605
+  IsDeleted: false
+- RecordId: 9204457d-4add-f111-84e7-7c1e522b2811
+  DisplayName: demo-liquid
+  CheckSum: 3c8d4db7afe8b3b76639f39df2d6ddc84f52aadb3736e830e8acb833d4045814
   IsDeleted: false
 - RecordId: 980c4ea2-d4d1-f111-a05b-7ced8da2641f
   DisplayName: gamma
   CheckSum: 0fcfb7688a56c687c4ee25689ff040877c083ca5c0eafb8bf749130cbfd15ac1
   IsDeleted: true
+- RecordId: a930b092-fddf-f111-84e8-7c1e522b2811
+  DisplayName: demo-cloudflow
+  CheckSum: 1dc9e9ac791286e23dfdef46a557ca6682edc7fe8235786be6d90f18d3fdc07c
+  IsDeleted: false
+- RecordId: af053914-aadf-f111-84e8-7c1e522b2811
+  DisplayName: demo-dataverse
+  CheckSum: 839799f364bcd83bec856a1bb9ea85406520bdcc43f3b76fb75ed692136f6773
+  IsDeleted: false
 - RecordId: b1d7a391-6fd2-f111-a05b-7ced8da2641f
   DisplayName: sl-sitesetting-ev
   CheckSum: d119a9a70804995522352f1ed656d6cc55b3ec6231de1a030dfabacbe12b371a
   IsDeleted: false
+- RecordId: b5a0e14a-45dd-f111-84e7-00224898f0b4
+  DisplayName: demo-form
+  CheckSum: 328da07668eaef6f3687175bbb975942666d96539c94a88ce8fc6d208db6339f
+  IsDeleted: false
+- RecordId: b5b33273-81dc-f111-84e7-7c1e522b2811
+  DisplayName: demo-user
+  CheckSum: 6e7b762dfc088894ac46dcfe295bbbf90d6b1e7c80e1f4a5339a1ee9c433eaa4
+  IsDeleted: false
 - RecordId: bda0f0a5-6fd2-f111-a05b-00224898f0b4
   DisplayName: test
-  CheckSum: 3fa0c6495878c2f7e199e51726cdfb19e14f47e32297751021112a1d8d05f672
+  CheckSum: 12522de233584bc96fd3a56911a509eb36f207afc7f488d96842d9b685c148a0
   IsDeleted: false
 - RecordId: bff7b7eb-6fd2-f111-a05b-00224898f0b4
   DisplayName: sl-httpclient
-  CheckSum: 5b0d9d9cdeed0d21c38821380392323554770cc28c9261f2a44a2c012645d291
+  CheckSum: fc537c3acc57990d7f5317cf33072723030eedab1c2e13fce71ad296b9818a5c
+  IsDeleted: false
+- RecordId: c5cf30a8-7edc-f111-84e7-7c1e522b2811
+  DisplayName: sl-hr
+  CheckSum: 54d5b4c7de9abb51a423e066d1d9f6cf151ca89263b4531485af82eb0263f9fa
   IsDeleted: false
 - RecordId: cad887c4-40d3-f111-84e8-7c1e522b2811
   DisplayName: iota
@@ -159,13 +245,21 @@ adx_serverlogic:
   DisplayName: test
   CheckSum: a197baa886b536ba98137ffffbbb761c644bbee5aa6dffc13c7fbe6eb089a69a
   IsDeleted: true
+- RecordId: d0159bf2-a1df-f111-84e8-7c1e522b2811
+  DisplayName: demo-apiwork
+  CheckSum: 023b2fb4dbaa757bb8a032837d515913e68833285fc314f206443d54f842b23c
+  IsDeleted: false
 - RecordId: d029c29d-6fd2-f111-a05b-7ced8da2641f
   DisplayName: sl-context
-  CheckSum: 344c7b1261e328d799b5d39a5975d508292576efe47a41528392057f143a3f24
+  CheckSum: b3d0a5ea18d6be4264d7149de5d3bba82f2f9de72b620f37c9ffebf3309b1fbd
   IsDeleted: false
 - RecordId: d90c22cc-40d3-f111-84e8-7c1e522b2811
   DisplayName: sl-graphapi
-  CheckSum: b8af360241afb778b9954401fc7db3731a11cac6e99bb940ec500d2bd78389f8
+  CheckSum: bdbf6d303505336f5ddb34dae72a8ae651a6b5582640479f834512e83bfa1665
+  IsDeleted: false
+- RecordId: f3ee4e04-9fdc-f111-84e7-00224898f0b4
+  DisplayName: test-11sep2026
+  CheckSum: 3805bd6a7cb82766697a5441a991ab4df56fe38bed9b11ad05b48160392fec83
   IsDeleted: false
 adx_serverlogic_adx_webrole:
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
@@ -173,16 +267,48 @@ adx_serverlogic_adx_webrole:
   CheckSum: 0a0d97e091d58a0e2a02d98def38f37e4c6fe4ad2fdd747b0d5e847182f7a3db
   IsDeleted: true
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:0c844b79-9fdc-f111-84e7-00224898f0b4:adx_webrole
+  CheckSum: fca7f8dd4251110c2f4dc67253fb928f172ae17b7464f245fab63175e5283201
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:2094ee66-e7dc-f111-84e7-00224898f0b4:adx_webrole
+  CheckSum: afbbab97b833837a3845aa4bec68031ed73dfd7f2df20235347dd9a3ecc6862a
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:21350e1d-1cdf-f111-84e8-00224898f0b4:adx_webrole
+  CheckSum: 3ff3e6343eeaf921165383b692133d121e86b1fd22079ca111aa3c7fd2481d81
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:2b553ebb-40d3-f111-84e8-7c1e522b2811:adx_webrole
   CheckSum: fd6790befdcb9a3d1e74ff6a441639851c4e9bb2ca529826f10eacb138d13236
   IsDeleted: true
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:2dd6938b-11de-f111-84e7-7c1e522b2811:adx_webrole
+  CheckSum: 9f3b02a13ccaed75a14b645a10ecb3936df799aa2ce345c7723d6cb34d5909ef
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:38edc51b-14db-f111-84e7-7c1e522b2811:adx_webrole
+  CheckSum: 8b781188dae6392ac0d03a13d46f3f4347eee90b5d905234e2862efa4d0c16e4
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:3af5e4d7-47dd-f111-84e7-00224898f0b4:adx_webrole
+  CheckSum: d1901d998e6796808bccc228e527fffa38ae7ac3ab44c0e80319be814d22e61f
+  IsDeleted: false
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:4e838caf-6fd2-f111-a05b-00224898f0b4:adx_webrole
   CheckSum: 545e71655cd4a6c66955fc0484f6a5b9006c9ab4e47f894dd41754a386f6d79b
   IsDeleted: false
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:4f1dec38-15de-f111-84e7-00224898f0b4:adx_webrole
+  CheckSum: 5a29a9bc920ed846abebdd858d76cbd97f36da55c2a8341d8bee5af8ab5f76a1
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:59069882-6fd2-f111-a05b-00224898f0b4:adx_webrole
   CheckSum: 14844304ff831d115233272dcad3f12be34dddb5babbd2a33de0f9ac50e7725a
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:5c68b9ef-14df-f111-84e8-00224898f0b4:adx_webrole
+  CheckSum: d3f45a681bdbb7d16977c08ea65dfc0a5f532bf92b39d74e85aada07a8d7a060
   IsDeleted: false
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:600749ed-6fd2-f111-a05b-7ced8da2641f:adx_webrole
@@ -193,12 +319,40 @@ adx_serverlogic_adx_webrole:
   CheckSum: d46bc8fc94bc5c9af4801318c7bfb0abe74526792cfc621fdbdc35a2bd3471c1
   IsDeleted: false
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:843aaf34-d1df-f111-84e8-7c1e522b2811:adx_webrole
+  CheckSum: 1bbee403d8637263ccb513297edd88b24b575490e35d656ed5fe671b16945995
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:87f88df2-9fdf-f111-84e8-00224898f0b4:adx_webrole
+  CheckSum: f213ce8dca542b3cbf9bfa38a62d564cd243f269321ee862019daf5f328d2977
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:89161a87-f4dc-f111-84e7-7ced8da2641f:adx_webrole
+  CheckSum: da4e312f4a8ebaa67d7568375e5da0980d296665b052940cc4a104ed8e70f721
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:9204457d-4add-f111-84e7-7c1e522b2811:adx_webrole
+  CheckSum: c2ab8a6e1a8cd0dccff2677219cfced695f2c1c6fa0282fda63d30445addbfaf
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:980c4ea2-d4d1-f111-a05b-7ced8da2641f:adx_webrole
   CheckSum: 690c0a6e2a83d9d82e487554520714d1a012ae678e76f186fbdd907dfc95cb2c
   IsDeleted: true
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:a930b092-fddf-f111-84e8-7c1e522b2811:adx_webrole
+  CheckSum: 8ca550245c49b6671b5cf7b3c8681533d6817ceb0aa127d15850dea9df4adaff
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:af053914-aadf-f111-84e8-7c1e522b2811:adx_webrole
+  CheckSum: 50d9c2c8391068ef963039bdd8083b211a742619653c3da56cac1d53de3c2241
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:b1d7a391-6fd2-f111-a05b-7ced8da2641f:adx_webrole
   CheckSum: 04d9af4492bd7db2269f9d603fc53b3cd211c11b9b7c4edac8b641ab894fa72f
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:b5a0e14a-45dd-f111-84e7-00224898f0b4:adx_webrole
+  CheckSum: 7436147cc268cea34fad30f0b73969b2d2c3132e4b86d378d17689f1292db5fd
   IsDeleted: false
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:bda0f0a5-6fd2-f111-a05b-00224898f0b4:adx_webrole
@@ -209,9 +363,17 @@ adx_serverlogic_adx_webrole:
   CheckSum: 7fa28765af30c576c6b215287be2cef235d1260a14f58412339d50a64661afaa
   IsDeleted: false
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:c5cf30a8-7edc-f111-84e7-7c1e522b2811:adx_webrole
+  CheckSum: cd8ca0adcda8c738cd5ec3b575b8e7eef103cb0fab2d7c5f841939b09fc40cf3
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:ce16cc53-97d8-f111-84e8-7c1e522b2811:adx_webrole
   CheckSum: f8f33b6cfe8a919ee2499fcb6b20d5821d9d4ff82818e6ccd020ad06e696c761
   IsDeleted: true
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:d0159bf2-a1df-f111-84e8-7c1e522b2811:adx_webrole
+  CheckSum: 39e7c2c65c5dbedcce4176ff0fa34e205e0f79d5451533fbfe5412fc2b12ac60
+  IsDeleted: false
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:d029c29d-6fd2-f111-a05b-7ced8da2641f:adx_webrole
   CheckSum: 18442db5f68e62eebbb5eaeb0e62c76d5a76fd927f04d4603fa5398e14dfee01
@@ -219,6 +381,14 @@ adx_serverlogic_adx_webrole:
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_serverlogic:d90c22cc-40d3-f111-84e8-7c1e522b2811:adx_webrole
   CheckSum: 286d58377a007635216d725ff193bb99f2e903384c695fffe9cf533f4e3a0310
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_serverlogic:f3ee4e04-9fdc-f111-84e7-00224898f0b4:adx_webrole
+  CheckSum: 3ac899f04586ae10080da578f14a030bcc27677a7226f35f14b163d0c619bdc0
+  IsDeleted: false
+- RecordId: e08fce22-2f90-4d58-be1b-111178bf57e8
+  DisplayName: $RELATIONSHIP$adx_serverlogic:b5b33273-81dc-f111-84e7-7c1e522b2811:adx_webrole
+  CheckSum: b0b5d02b103f39242a87d3bda7405f0d041037da72b5f4bbed559ef8a7a26890
   IsDeleted: false
 adx_sitemarker:
 - RecordId: 4bb2881a-edc5-4931-8ae6-25f82bdb317a
@@ -249,6 +419,10 @@ adx_sitesetting:
 - RecordId: 05489b5f-95d8-f111-84e8-7c1e522b2811
   DisplayName: ServerLogic/AllowedDomains
   CheckSum: 221752d3a63c919ee0954ff7b5a0e047d32db82a37a652be686ac5b5d5f35680
+  IsDeleted: false
+- RecordId: 077d1aae-56bc-493e-863c-31b64854fe3f
+  DisplayName: ContentDeliveryNetwork/WebPages
+  CheckSum: 534b0e9216dae8bbe943d5bd7b0e0364effea49b0b5741176c21e2f199347973
   IsDeleted: false
 - RecordId: 086a9824-0542-442c-9217-d4db4405b50d
   DisplayName: Authentication/Registration/AzureADLoginEnabled
@@ -298,6 +472,10 @@ adx_sitesetting:
   DisplayName: UserTrace/Debug
   CheckSum: 69c49d36e29020046737b48dc4624b09f6e7a4b65158af6faf1102837a9d2924
   IsDeleted: false
+- RecordId: 3acbfcac-04db-f111-84e7-7c1e522b2811
+  DisplayName: Webapi/Enabled
+  CheckSum: 8a8c67520b4ee600f4cc4894acf330a028abb260321e920f408c444d321dbb85
+  IsDeleted: false
 - RecordId: 3d8f112b-57f2-40cc-a7cf-70e624baafd2
   DisplayName: Authentication/LoginThrottling/MaxAttemptsTimeLimitTimeSpan
   CheckSum: 813d928d5bb6c48a6bb7069b4b0f7a4ec7a6f713dfe5e2e696b4f2c6ff909b6f
@@ -321,6 +499,10 @@ adx_sitesetting:
 - RecordId: 49f56e16-e4ec-49a8-9284-f04178ec8579
   DisplayName: Authentication/OpenAuth/Twitter/ConsumerKey
   CheckSum: 875ad593d82beba48a043e1812d141090062fc8bfeb257b1c632f0be96563727
+  IsDeleted: false
+- RecordId: 4b9ba3c9-01e2-f111-84e9-00224898f0b4
+  DisplayName: ContentDeliveryNetwork/FileExtensions
+  CheckSum: ba15c07fbe4ad38002a7ca3a34d278e67f68863c1f39ad4680f77fa8e16dd6e2
   IsDeleted: false
 - RecordId: 4d83a104-7c07-4d35-a079-53734ecb74b1
   DisplayName: Authentication/LoginTrackingEnabled
@@ -469,7 +651,7 @@ adx_sitesetting:
 adx_webfile:
 - RecordId: 50b8c38d-8297-4a87-bd1e-f8ab218b23dd
   DisplayName: portalbasictheme.css
-  CheckSum: 47b15f05049477403be39cb88aaf1f49f091a2cbf5e5d0d7a6918c4b7d9c3f49
+  CheckSum: 84f5d43f40aa36d0983fa633aef41b824ce44bbf798e0e9ef16b1801ae95fbb5
   IsDeleted: false
 - RecordId: 621e3e54-674e-4d0a-934e-bc9fa5426cad
   DisplayName: Sony_Alpha_logo.png
@@ -491,6 +673,10 @@ adx_webfile:
   DisplayName: Logo-sm-64.png
   CheckSum: 60f0eafd915f8d7321481ce13dcf8752a8a743b30ab3f63de5fbae0346836f49
   IsDeleted: false
+- RecordId: f5491423-5bde-f111-84e7-7ced8da2641f
+  DisplayName: San Francisco
+  CheckSum: ec64b0119c22ae0d763070e33b6912c68a108b59849eb2a682413dc38de6e9b5
+  IsDeleted: false
 - RecordId: f695b2ff-784b-4f23-aea3-694d3273ed5f
   DisplayName: robots.txt
   CheckSum: ef46ceebe72dbaa3c02a51ce56bf355e76795b2463ec06fcf624e22331e3f429
@@ -504,25 +690,61 @@ adx_weblink:
   DisplayName: Greek-deleted
   CheckSum: ab76bcdb6def8bb8f1d062d8ad2292aeaea89bc3ca6c99e2936fc14110f88c28
   IsDeleted: false
+- RecordId: 2c9e9a2f-dc38-55ef-88be-c3b49c6911ca
+  DisplayName: BS-Alpha
+  CheckSum: 752f205a31fc5ae43f9042d93ae34509ab2b536ee69ffc9c1359e3b4f30a6e42
+  IsDeleted: false
 - RecordId: 327a1a94-2c3d-a515-ceaa-f04f3cd019a3
   DisplayName: SL-02
-  CheckSum: 33a5f13384dea7aebe8703650bb8c065f411c00c76b6dbff8173ac8b15ef0c69
+  CheckSum: abe5bf89fc0640c9cec5a4da263b91d05cc14e1e1e068675800244d16a8ae0bf
+  IsDeleted: false
+- RecordId: 34a6f014-3cb6-7c07-de3c-765818ca7819
+  DisplayName: DEMO-LOGGER
+  CheckSum: bd60b3be4ea21dafb2eb1937c4a4199462b045d3508a168ccc6f6d84e64f95d7
   IsDeleted: false
 - RecordId: 3577e367-f125-1267-f9d8-b463e916f443
   DisplayName: Web-Page Template Demo
   CheckSum: df0e0437fd6f9d924d85dc4d364d6db65fccb29f8c28c6796599a95e86a5d74a
   IsDeleted: false
+- RecordId: 53a6b436-5312-a81e-9863-c59be4ad0439
+  DisplayName: DEMO-FORM
+  CheckSum: a97155b761e5fb622d6ddfc90d76ca277bc582e306b448d5e588b732803a9163
+  IsDeleted: false
+- RecordId: 568cad4a-fc14-7f35-a599-c590dabe564d
+  DisplayName: Bootstrap
+  CheckSum: 8fa15c22e91beb0ab10dba6ae34faaca8f91e5a4a00bbea2a928cb2fb621e356
+  IsDeleted: false
+- RecordId: 5957b7a1-e2c0-2e0e-0f75-cc8b28c8435d
+  DisplayName: BS-Beta
+  CheckSum: 7830c2d34978720e253785b4ac7557ca5bc7f23d1a580d9edd82627d346909de
+  IsDeleted: false
 - RecordId: 5c80f52a-6859-4b0e-e70a-9f70f523ba7c
   DisplayName: DEMO
-  CheckSum: d1d9a1458f7470490cfe35f7dc30d52a2b10eb46761ec07538663cb78d8e2594
+  CheckSum: 988393353bd05ba4e98450d5b82fd78ed52de712b2624a1d5eabd52814c59145
+  IsDeleted: false
+- RecordId: 5d9ddb2d-c75c-8090-78a8-056924fab1e1
+  DisplayName: SL-03
+  CheckSum: 8c6987962ad0a790ad18e5507657e2b536a01ea2176773dfe703e2fa15bfcb2f
+  IsDeleted: false
+- RecordId: 68acd8d1-5d3c-0c46-7a80-a8cf398b7773
+  DisplayName: DEMO-LIQUID
+  CheckSum: da205a06616795f387d324c380f81ff33a90267d45cd67aac87fc73ea4cd40ad
   IsDeleted: false
 - RecordId: 7c24f74f-0034-42a5-b0c4-50be451a1232
   DisplayName: Profile
   CheckSum: 04c88b236b0084740479cfa4c0bb5a7221343db2a738ca3b7c48b2c56e7fef1a
   IsDeleted: false
+- RecordId: 8e7f01b6-f73b-8ca0-568c-d75762a15120
+  DisplayName: SL-04
+  CheckSum: 7fba97796a623cdd0ca6dd51e8f914775523812dc99e072cc6c02bf866b2052e
+  IsDeleted: false
 - RecordId: a6237a9a-c098-da24-d156-629fe061ad42
   DisplayName: Accounts
   CheckSum: 37074777b9ece316176dd79148983039a646724bc7d5a951521ef90c0bd0ddb6
+  IsDeleted: false
+- RecordId: aa1d912f-f303-bca5-3c9e-82479dbe3450
+  DisplayName: DEMO-DATAVERSE
+  CheckSum: f52f850fea4135ce8e35fc9ad4cde92e3c52157c48f60430a48c7acd7dab2c70
   IsDeleted: false
 - RecordId: b80923cc-f7f8-80ba-7c84-c4bb6188fa2e
   DisplayName: Contacts
@@ -534,7 +756,7 @@ adx_weblink:
   IsDeleted: false
 - RecordId: d66152c6-d06f-b53e-edb3-88cfb3118845
   DisplayName: SL-01
-  CheckSum: 4f71e785e39eb132bd52430da45423cb8f92991e3d6edc93afab576b80e9293c
+  CheckSum: 0dfac291a281772900b9f85c9468016079a9e9811596e740cfd6f96cddad7ef5
   IsDeleted: false
 - RecordId: d93e1a39-3e20-22f5-b572-2d82dc11a5f5
   DisplayName: JS-deleted
@@ -543,6 +765,10 @@ adx_weblink:
 - RecordId: f58e3708-b07c-1a8d-c77d-9c625526a610
   DisplayName: Server Logic
   CheckSum: c8e725c96784fee81dc6a5a8f07343ccc7a68166a425fbf1abbfab2535e7148c
+  IsDeleted: false
+- RecordId: fbdd46d4-f971-1f4d-6124-9d36bfff53bf
+  DisplayName: SL-Logger
+  CheckSum: 393543f2cebfe23419db16f4d1e101e743932bd0018ab4491ceb169d0229fb3f
   IsDeleted: false
 adx_weblinkset:
 - RecordId: 18872020-788b-4f4d-818a-ca93a912ed06
@@ -562,6 +788,10 @@ adx_webpage:
   DisplayName: Accounts
   CheckSum: e8d572aa290ffda1382cfdcb5ceb37eac03a146be1d16116fb42ff650b60fff8
   IsDeleted: false
+- RecordId: 038114d3-7e80-5786-e4e8-d9ce91362b20
+  DisplayName: DEMO-DATAVERSE
+  CheckSum: 2f5714c6c2259b1c2c0484a14a18eb0c877a36d18458632ac1a4d08aa00d7771
+  IsDeleted: false
 - RecordId: 0ee24c5e-05c6-1c49-68e8-852fc423e720
   DisplayName: Web-Page Template Demo
   CheckSum: da57c47956b21d1462dd42177da2f632e71ee8cb18a32d53585c1a24f9b409bf
@@ -569,6 +799,10 @@ adx_webpage:
 - RecordId: 0f0917a4-8e25-1cfc-7990-d8679510fc98
   DisplayName: Contacts
   CheckSum: ed237e37a460aba3046c55e5dcca5c132ddbef6820acccdc1e2c6b2fc23911c2
+  IsDeleted: false
+- RecordId: 1621730d-f70a-6b1b-c5cb-376e38e3c94f
+  DisplayName: Bootstrap
+  CheckSum: 2af44df304470a82b471026ccff2ad785b4c0a50f79ad992149ff3eb1f995f43
   IsDeleted: false
 - RecordId: 16963ad9-87d4-189d-5ce3-4f77caee8818
   DisplayName: JS-deleted
@@ -582,9 +816,17 @@ adx_webpage:
   DisplayName: Page Not Found
   CheckSum: 5d0e0c07a3a9a97c4f422ece1182bcfb1b206e7456437573332199dc63396fad
   IsDeleted: false
+- RecordId: 334e48c5-b5c5-c7be-4aae-20fb00cc84c2
+  DisplayName: SL-04
+  CheckSum: 1c513603d6470d9f53a1f9fa084855b9c5dd1e207459a5ccbff0d943ff8bdfc1
+  IsDeleted: false
 - RecordId: 33b28aa6-1481-4a34-b70d-a0b4461a473b
   DisplayName: Profile
   CheckSum: 1db6830b103919db7b076a1d0e588b5906116e2306388cb1f8ad83c973846363
+  IsDeleted: false
+- RecordId: 34368cce-8b99-3143-6265-3b06fc6e911f
+  DisplayName: BS-Beta
+  CheckSum: 99f7010c19085cbdfafe3d97fdf58121164708a2c93a1c207a7cef2b9393d46b
   IsDeleted: false
 - RecordId: 34bacd81-066f-7f99-52ca-5b28e474863a
   DisplayName: Accounts
@@ -592,27 +834,67 @@ adx_webpage:
   IsDeleted: false
 - RecordId: 39da604e-937c-451b-e39b-ffcebaffb662
   DisplayName: SL-01
-  CheckSum: 533330d09daa9f308d8dab561b9732a990fe35209f5aa56ccbd79c47daaa23fd
+  CheckSum: bf59237e74c390a56ea1dbd231ebda3cd63d6096d89e53b6a6e730c71300721d
+  IsDeleted: false
+- RecordId: 3c0bdc6b-0f50-309b-a8f4-1979fb996b8f
+  DisplayName: SL-Logger
+  CheckSum: cde5a83e3fdba97bc703cc7362edf641170bc319944cedb85d04e90332d633f4
+  IsDeleted: false
+- RecordId: 3cf9beba-abb5-9cf3-9d19-c367450372e7
+  DisplayName: SL-03
+  CheckSum: 9529bdf5273c09a742e48845927fb6197651d2faf73e6c94725960433a2860f8
+  IsDeleted: false
+- RecordId: 420c7e86-3ebe-3d1c-60c5-c8fe9bfc17b0
+  DisplayName: SL-Logger
+  CheckSum: 092651c949d4f3eae6cbcc36a2a8ecffbc5b7e0ed16cf87b81c2afef0c72feb0
+  IsDeleted: false
+- RecordId: 47d82f25-da0c-fb44-7dd0-b2e072524a88
+  DisplayName: BS-Alpha
+  CheckSum: 47a79df65c8749a0584cfe5cbea79b1a5df2e1adf02b7f253783c890b15bd3b5
   IsDeleted: false
 - RecordId: 4e10716d-f222-3d2b-9389-90e72e64fd56
   DisplayName: SL-01
-  CheckSum: 9746c68710afe8bd847bb515fb07ac226cc329eeaf9d3e5df6a611f60be0e1d4
+  CheckSum: 6cc0c03dbbf06592417148aa6cc9cf350e20827b785d94ee0ae23268e9bc17a1
+  IsDeleted: false
+- RecordId: 54ff3613-53e8-67fb-2a5a-0e058dda873b
+  DisplayName: Bootstrap
+  CheckSum: 9a4326f722942272db8333803130037d9fe688d65f19aaa52fe04f830547ce6b
+  IsDeleted: false
+- RecordId: 5702643b-7c32-7fec-c3b4-cf1faad7e8b5
+  DisplayName: DEMO-FORM
+  CheckSum: 4543eab8adab0dfa2480a6888e779807553811613ba90e41c5d78cadfc860713
   IsDeleted: false
 - RecordId: 658b8cb9-14cb-4a58-bc49-1fdf5ca6f6f8
   DisplayName: Search
   CheckSum: fe5d805388bedd5653859d7de11885a66681200d20d227528b8e36a1fe8f6ac3
   IsDeleted: false
+- RecordId: 6fd74896-0c29-2f67-16d6-b367caf45554
+  DisplayName: DEMO-LIQUID
+  CheckSum: 4af05f8b1ed4984881e256132f0f08b28926de951c7b8f8b70e69990f304d9d8
+  IsDeleted: false
 - RecordId: 70a29f1f-4824-3e74-d6d3-9a7c49346faa
   DisplayName: Server Logic
   CheckSum: 9ad2f67fce417c0d02e66d6fbc2698048961eec8dedb29f9707e63373f1dce1a
+  IsDeleted: false
+- RecordId: 72bbaecf-3dbe-5539-cb25-63b82077da26
+  DisplayName: DEMO-LIQUID
+  CheckSum: 17d7961d238ea201be574c05ea4768e0b6d8b1b3e92448fe5fc26203cde5b8a8
   IsDeleted: false
 - RecordId: 77560c8f-ebf6-5589-1069-f10feb0f5905
   DisplayName: Web-Page Template Demo
   CheckSum: b3538ec8453ef84fa05da495b1c743a2fd45e7f34416ada662398a0524d57ca9
   IsDeleted: false
+- RecordId: 780b71ad-06b2-6b4c-bb1b-b396e92ed45e
+  DisplayName: BS-Beta
+  CheckSum: 0f27575ae61f96b0198d997c8a6559d31447bbcc1e50780a87005dcf54fe8a7f
+  IsDeleted: false
+- RecordId: 7a003a51-f845-6403-f29a-8d095a41e8c2
+  DisplayName: BS-Alpha
+  CheckSum: 0a7b57916d6f067d350a7be48e6b3d7aa9f05ac6785314fb97c9114648a9e953
+  IsDeleted: false
 - RecordId: 7b493123-1aa9-5a9c-e9a3-ae3b2e33cac2
   DisplayName: DEMO
-  CheckSum: 1dab434308153be1a671ab57730e950b31996187a2c062a129c7f9439171483d
+  CheckSum: 08ca04af814f165564b24c5df8b2f0ef738d75949609c46eaf16120c4dd144ef
   IsDeleted: false
 - RecordId: 7ff3793e-4973-0d75-7568-fc021b383c49
   DisplayName: Contacts
@@ -634,9 +916,21 @@ adx_webpage:
   DisplayName: SL
   CheckSum: a4042e9097d3c2ed789976dd61811585bc1fb615bb8bf6e7a04060472c0be92e
   IsDeleted: false
+- RecordId: 99a9f9eb-dafb-4e3b-c11c-064c30aa27b9
+  DisplayName: SL-04
+  CheckSum: 822432ea207daba5d0471fbd7d65c56bd56b1c7dfd368817c95d74a1eea12806
+  IsDeleted: false
 - RecordId: 9a54086f-75ea-ca78-8a7e-494894f389d4
   DisplayName: SL
   CheckSum: cba3b5616712d89bf7a0f17da5204cb7945c420881d77051b292da3270c0a30f
+  IsDeleted: false
+- RecordId: acb1e30a-4090-e1f9-cec3-ebde6f048a59
+  DisplayName: DEMO-LOGGER
+  CheckSum: 50b2aff4ced36a2e64a8810e439f259c5e41ed802fd13f2ac9297f84ced3ff3e
+  IsDeleted: false
+- RecordId: b9363198-f595-f43d-2129-3514eff71fc2
+  DisplayName: DEMO-LOGGER
+  CheckSum: 519dc126428d1d7c9ee894eee757054df4ddf3175dac646bb0189cb535d06135
   IsDeleted: false
 - RecordId: b9e373ca-634e-a6e4-77d3-c08b2d03b223
   DisplayName: DEMO
@@ -645,6 +939,10 @@ adx_webpage:
 - RecordId: ba2d3540-bfa9-428b-a188-2dc81f7470d3
   DisplayName: Profile
   CheckSum: 1e434bd076cddccee72f0a7919192289ce3469023025429f96d8adab7d70a2ea
+  IsDeleted: false
+- RecordId: bba81ccc-4008-558e-2612-521a7bec4590
+  DisplayName: SL-03
+  CheckSum: c0a66d7f353fc37d99cc2e43bb6af9ef50c6f45cc4060a97a3643a45ee7b1e3c
   IsDeleted: false
 - RecordId: d112ccc2-3a3d-48ab-9dd1-7de49893833d
   DisplayName: Access Denied
@@ -656,7 +954,11 @@ adx_webpage:
   IsDeleted: false
 - RecordId: d426c799-ba46-4b2d-37c5-64bebe45e51e
   DisplayName: SL-02
-  CheckSum: 630a50fcec7df2528f9e1386a9b45cfdf444bd3858f96b5b6338487209741e2d
+  CheckSum: 29a41247ba2e947adc82e903ae58d3d4b1d84ebf1a0bce73a0270c4fe955521d
+  IsDeleted: false
+- RecordId: daf4879c-3344-b57d-4da2-50a6f37bdf3f
+  DisplayName: DEMO-FORM
+  CheckSum: a80344e5a139c810feede9cdc1a452b0f8e040242f1a9a433446a520e8b99a31
   IsDeleted: false
 - RecordId: dee38912-f05c-4023-be16-a11b281c57b9
   DisplayName: Search
@@ -672,7 +974,11 @@ adx_webpage:
   IsDeleted: false
 - RecordId: f6738c89-65f3-cacf-e586-56471b963569
   DisplayName: SL-02
-  CheckSum: 83e10d41336e68da48697f8f68828488b14018a220490272ea80e68d8593e436
+  CheckSum: d9bbae680f47d9c736ecd40295260e56ee9ede422d14604f9ff03dd51bc75abe
+  IsDeleted: false
+- RecordId: ff4027fe-a0f4-d18d-97f2-fe12b896898a
+  DisplayName: DEMO-DATAVERSE
+  CheckSum: 102229ea5f890e90d5ebb996325b8e6a46590c1a79734800f5b93db141945964
   IsDeleted: false
 adx_webpageaccesscontrolrule:
 - RecordId: 365b558a-19aa-41d2-b865-6f998053e982
@@ -687,10 +993,18 @@ adx_webpageaccesscontrolrule:
   DisplayName: Grant Change to Administrators
   CheckSum: 144582a5d414372b64a90bc35bef91cd2cf236c600894b8f840cd5e252299461
   IsDeleted: false
+- RecordId: d1ad0548-e901-4d69-d2f3-af12bd2c5d6c
+  DisplayName: Restrict Read on SL
+  CheckSum: 0d7ae5cccd6f2469258982ce7fcaa0c623069578a4157d3c52492c1c83b357ad
+  IsDeleted: false
 adx_webpageaccesscontrolrule_webrole:
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:48585c8a-d39c-f7b4-0b7b-968a449803f3:adx_webrole
   CheckSum: 581ad2eee957ba33b0ddeca578baade13924cf08cb8eba7f55ccd94aa4e1ae97
+  IsDeleted: false
+- RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:d1ad0548-e901-4d69-d2f3-af12bd2c5d6c:adx_webrole
+  CheckSum: e949dfb425c8ca318ddd46ebf4098e3c7390169b841b0aec7cd07fb1331eace2
   IsDeleted: false
 - RecordId: dfb8ecec-9c07-4331-9264-78902f53b053
   DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:73e99b33-8f19-4edc-94f7-e8b4dd619bdd:adx_webrole
@@ -699,20 +1013,20 @@ adx_webpageaccesscontrolrule_webrole:
 adx_webrole:
 - RecordId: b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
   DisplayName: Authenticated Users
-  CheckSum: a80d62c777f6332e0052be815ec44460616906441d32d5cc9506c2d743f968ea
+  CheckSum: 91163215898baf35e02d8c40005dc3e41a55dd062331eb8d027407462311428d
   IsDeleted: false
 - RecordId: dfb8ecec-9c07-4331-9264-78902f53b053
   DisplayName: Administrators
-  CheckSum: fba8f2058f02f9474fd42eb15689cee3d58bc362a3b6617a4a8f5b11f1df78c5
+  CheckSum: 0d433b47e968b5f054564fdefb1690875fe204f7f8882650ce5e968e65d5306f
   IsDeleted: false
 - RecordId: e08fce22-2f90-4d58-be1b-111178bf57e8
   DisplayName: Anonymous Users
-  CheckSum: 8625fd6c73feb514eaf4ef60e9917237b3ca620c7ec7b1a62328ab743e365aa3
+  CheckSum: ac9d284183bd483d6b1572548eb59ef86fe6a460c246ad0d91a21877f4b602ca
   IsDeleted: false
 adx_website:
 - RecordId: bcd78256-d694-470a-b411-2e9deeddabf0
   DisplayName: Girish Alpha - girish-alpha
-  CheckSum: 25fd6c60cab1b97468b8ac8a0549bc1c53ca6be118f24ce006f893a6385d67ef
+  CheckSum: 4b20af7f8d805f671c4105616d10a5293c8bddc0d04a87a5b7624663e73635bb
   IsDeleted: false
 adx_websiteaccess:
 - RecordId: 3658e78e-46c8-4c5e-a67b-a2a97959645d
@@ -795,6 +1109,10 @@ annotation:
   DisplayName: Sony_Alpha_logo.png
   CheckSum: 02cce9557a9df385b0faa870af546ad79391e7df48d1c62f924a9e22a1e553c5
   IsDeleted: false
+- RecordId: 40b0a529-5bde-f111-84e7-7ced8da2641f
+  DisplayName: sanfran.jpg
+  CheckSum: f99f76933104ebb544c6a161a4b35f19db3979315aee2d2d1886862b899a1b61
+  IsDeleted: false
 - RecordId: 6248363c-cfd1-f111-a05b-7ced8da2641f
   DisplayName: robots.txt
   CheckSum: 1ab8954c859eb32fa1bf42fe872f171531fc68fe8149fad619fee42965c1fd1b
@@ -811,7 +1129,11 @@ annotation:
   DisplayName: bootstrap.min.css
   CheckSum: b87fdf8ed578d5f628b476e71bfcedbdd789be3528e76a97ffbbe73a5ea3b765
   IsDeleted: false
+- RecordId: 9dc0daf6-5cde-f111-84e7-00224898f0b4
+  DisplayName: portalbasictheme.css
+  CheckSum: eed58772c1c0b8b40f9076de004c32eb99968f3e8d4288d59bd7b2709bec96cc
+  IsDeleted: false
 - RecordId: d5843c76-d1d1-f111-a05b-7c1e522b2811
   DisplayName: portalbasictheme.css
   CheckSum: ee77b42937232ab19280259da7adb668a76445f49df463dffbaa0eb0f3c7ea25
-  IsDeleted: false
+  IsDeleted: true

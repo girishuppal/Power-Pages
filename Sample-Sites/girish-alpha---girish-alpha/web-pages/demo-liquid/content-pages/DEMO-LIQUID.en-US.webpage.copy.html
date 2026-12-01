@@ -1,0 +1,23 @@
+<div class="row sectionBlockLayout text-start" style="min-height: auto; padding: 8px;">
+    
+
+
+  <p> Liquid Code Example </p>
+
+  {% assign inputData = '{ "sport":"cricket","open": "IPL","venue":"mumbai" }' %}
+
+  {% serverlogic output: result, name:'demo-liquid', operation:'liquidDemo', input: inputData  %}
+
+
+  {% if result.success %}
+  <p> Sport: {{ result.data.sport | escape}} </p>
+  <p> Open: {{ result.data.open | escape }} </p>
+  <p> Venue: {{ result.data.venue | escape }} </p>
+  <p> Method: {{ result.data.method | escape }} </p>
+  <p> FunctionName: {{ result.data.functionName | escape }} </p>
+
+  {%else%}
+  <p> The server logic has failed </p>
+  {%endif%}
+  </div>
+  

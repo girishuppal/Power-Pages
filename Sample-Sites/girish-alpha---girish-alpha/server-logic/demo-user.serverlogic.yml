@@ -1,0 +1,6 @@
+adx_description: Exploring Server User object
+adx_display_name: Demo User
+adx_name: demo-user
+adx_serverlogic_adx_webrole:
+- e08fce22-2f90-4d58-be1b-111178bf57e8
+adx_serverlogicid: b5b33273-81dc-f111-84e7-7c1e522b2811

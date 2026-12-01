@@ -1,0 +1,32 @@
+<div class="row sectionBlockLayout text-start" style="min-height: auto; padding: 8px;">
+
+
+  <div class="container bg-primary p-5 rounded text-left">
+      <div class="column p-2"> Entity Name: <input type="text" id="entity" value="contacts" /> </div>
+      <div class="column p-2"> Data : <input type="text" size="80" id="data"
+          value="{ 'firstname':'G001', 'lastname': 'M009' }" /> </div>
+      <div class="column p-2"> ID: <input type="text" id="id" /> </div>
+      <div class="column p-2"> Parameters: <input type="text" id="param" value="$select=fullname,firstname" /> </div>
+    </div>
+  </div>
+
+  <div class="container bg-warning p-4 rounded text-left">
+      <div class="column">
+        <button id="b1" class="btn btn-danger" onclick="retrieve()">Retrieve</button>
+        <button id="b2" class="btn btn-danger" onclick="create()">Create</button>
+        <button id="b3" class="btn btn-danger" onclick="deleterecord()">Delete</button>
+        <button id="b4" class="btn btn-danger" onclick="update()">Update</button>
+        <button id="b5" class="btn btn-danger" onclick="retrievemultiple()">Retrieve Multiple</button>
+        <button id="b6" class="btn btn-danger" onclick="callAF()">Call Azure Function</button>
+    </div>
+  </div>
+
+  <div class="container bg-dark my-2 p-4 rounded text-left">
+     <button id="b7" class="btn btn-danger" onclick="callAF()">Call Azure Function</button>
+     <button id="b8" class="btn btn-danger" onclick="callCF()">Call Cloud Flow</button>
+  </div>
+
+
+
+
+</div>

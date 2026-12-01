@@ -1,0 +1,8 @@
+adx_CloudFlowConsumer_adx_webrole:
+- b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+adx_cloudflowconsumerid: 15507f87-fddf-f111-84e8-7ced8da2641f
+adx_flowapiurl: /_api/cloudflow/v1.0/trigger/a8687a40-fddf-f111-84e8-7c1e522b2811
+adx_flowtriggerurl: ''
+adx_metadata: ''
+adx_name: FLOW-POWERPAGES-SERVERLOGIC
+adx_processid: a8687a40-fddf-f111-84e8-7c1e522b2811

@@ -3,36 +3,34 @@ function test1() {
 }
 
 function test2() {
-    console.log("This is JS - test2 2");
+    console.log("This is JS - test2");
 }
 
-function test3(){
+function test3() {
+    console.log("This is JS - test3");
+}
 
-    shell.safeAjax({
+function B4Function() {
+    console.log("Entering B4function");
+
+    let onSuccess = (result) => {
+        var data = JSON.parse(result.data);
+        $("#placeholder1").text(data.text);
+    }
+
+    console.log("Shell Before");
+
+    webapi.safeAjax({
+    //shell.ajaxSafePost({
         type: "GET",
-        url: "",
-        contentType:"application/json",
-
-        succcess: function(res){
-            console.log(res);
-        }
-
-        
-
+        url: "/_api/serverlogics/test",
+        contentType: "application/json",
+        success: onSuccess
     });
+
+    console.log("Shell After");
+
 }
-
-async function getAPIExample() {
-
-    // let url = "https://contoso.com/objects";
-    // let header = { client_id: "00001111-aaaa-2222-bbbb-3333cccc4444" };
-    // let response = await Server.Connector.HttpClient.GetAsync(url, header);
-
-    let url = "https://dummy.restapiexample.com/api/v1/employees";
-    let header = "";
-    let response = await Server.Connector.HttpClient.GetAsync(url, header);
-}
-
 
 
 $(document).ready(function () {
@@ -40,5 +38,7 @@ $(document).ready(function () {
     //$("#b1").addEventListenerr('click', test1);
     $("#b1").css({ "font-family": "Verdana" });
     $("#b1").on("click", test1);
+    $("#b4").on("click", B4Function);
+
 
 });

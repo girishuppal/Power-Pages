@@ -1,0 +1,15 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.column {
+  background-color: #07a9ee;
+  padding: 20px;
+}
+
+.column {
+  background-color: #870aa3;
+  padding: 30px;
+}

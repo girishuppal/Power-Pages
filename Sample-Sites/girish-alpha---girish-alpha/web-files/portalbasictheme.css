@@ -5,25 +5,25 @@
  * Site Styling panel from Power Apps Portals.
  */
 :root {
-  --portalThemeColor1: #A9CD74;
-  --portalThemeColor2: #8AB458;
+  --portalThemeColor1: #E5CDFF;
+  --portalThemeColor2: #8764B8;
   --portalThemeColor3: #CDCDCD;
-  --portalThemeColor4: #5C7C35;
-  --portalThemeColor5: #F7FAF1;
-  --portalThemeColor6: #C3D9A1;
+  --portalThemeColor4: #664B8C;
+  --portalThemeColor5: #F9F8FC;
+  --portalThemeColor6: #D7C9EA;
   --portalThemeColor7: #FFFFFF;
-  --portalThemeColor8: #323130;
-  --portalThemeColor9: #43631C;
+  --portalThemeColor8: #191817;
+  --portalThemeColor9: #4D3273;
   --portalThemeColor10: ;
   --portalThemeColor11: ;
   --portalThemeColor12: ;
-  --portalThemeOnColor1: #323130;
-  --portalThemeOnColor2: #323130;
-  --portalThemeOnColor3: #323130;
+  --portalThemeOnColor1: #191817;
+  --portalThemeOnColor2: #FFFFFF;
+  --portalThemeOnColor3: #191817;
   --portalThemeOnColor4: #FFFFFF;
-  --portalThemeOnColor5: #323130;
-  --portalThemeOnColor6: #323130;
-  --portalThemeOnColor7: #323130;
+  --portalThemeOnColor5: #191817;
+  --portalThemeOnColor6: #191817;
+  --portalThemeOnColor7: #191817;
   --portalThemeOnColor8: #FFFFFF;
   --portalThemeOnColor9: #FFFFFF;
   --portalThemeOnColor10: ;
@@ -110,12 +110,12 @@ legend {
   color: #000000; }
 
 footer {
-  color: #323130;
+  color: #191817;
   font-family: Arial;
   font-weight: 400;
   font-size: 16px; }
   footer .footer-bottom {
-    background-color: #C3D9A1; }
+    background-color: #D7C9EA; }
 
 .columnBlockLayout {
   margin-top: 60px;
@@ -151,24 +151,24 @@ footer {
 .breadcrumb {
   background-color: transparent; }
   .breadcrumb > li a {
-    color: #5C7C35; }
+    color: #664B8C; }
     .breadcrumb > li a:hover {
-      color: #5C7C35; }
+      color: #664B8C; }
   .breadcrumb > .active {
     color: #000000; }
 
 .nav-tabs > li > a:hover {
   background-color: #f2f2f2;
-  color: #5C7C35; }
+  color: #664B8C; }
 
 .nav-tabs > li > a:focus {
   background-color: #f2f2f2;
-  color: #5C7C35; }
+  color: #664B8C; }
 
 .btn-primary {
   color: #FFFFFF;
-  background-color: #5C7C35;
-  border-color: #5C7C35;
+  background-color: #664B8C;
+  border-color: #664B8C;
   border-radius: 2px;
   font-family: Arial;
   font-weight: 600;
@@ -176,30 +176,30 @@ footer {
   padding: 6px 20px;
   width: fit-content;
   border-style: solid;
-  background-color: #5C7C35;
+  background-color: #664B8C;
   color: #FFFFFF; }
   .btn-primary:hover {
     color: #FFFFFF;
-    background-color: #43631C;
-    border-color: #43631C; }
+    background-color: #4D3273;
+    border-color: #4D3273; }
   .btn-primary:active, .btn-primary.active {
     color: #FFFFFF;
-    background-color: #43631C;
-    border-color: #43631C; }
+    background-color: #4D3273;
+    border-color: #4D3273; }
     .btn-primary:active:hover, .btn-primary:active:focus, .btn-primary:active.focus, .btn-primary.active:hover, .btn-primary.active:focus, .btn-primary.active.focus {
       color: #FFFFFF;
-      background-color: #43631C;
-      border-color: #43631C; }
+      background-color: #4D3273;
+      border-color: #4D3273; }
   .btn-primary:focus, .btn-primary.focus {
     color: #FFFFFF;
-    background-color: #43631C;
-    border-color: #43631C; }
+    background-color: #4D3273;
+    border-color: #4D3273; }
 
 .static-top.navbar-dark {
-  background-color: #A9CD74; }
+  background-color: #E5CDFF; }
 
 .navbar-toggler {
-  background-color: #5C7C35; }
+  background-color: #664B8C; }
 
 .static-top.navbar .menu-bar > .navbar-nav > li > a {
   font-family: Arial;
@@ -210,72 +210,72 @@ footer {
     text-decoration: Underline; }
 
 .navbar-dark .navbar-toggler {
-  border: 1px solid #5C7C35; }
+  border: 1px solid #664B8C; }
   .navbar-dark .navbar-toggler:hover {
-    background-color: #43631C;
-    border-color: #43631C; }
+    background-color: #4D3273;
+    border-color: #4D3273; }
   .navbar-dark .navbar-toggler:focus {
     border: 1px solid #000000;
-    background-color: #43631C; }
+    background-color: #4D3273; }
   .navbar-dark .navbar-toggler .navbar-toggler-icon {
     background-image: url("data:image/svg+xml;charset=utf8, %3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23FFFFFF'  stroke-width='3' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E"); }
 
 .navbar-dark .navbar-nav > li > a, .navbar-dark .navbar-nav > li.dropdown > a {
-  color: #323130;
+  color: #191817;
   font-family: Arial;
   font-weight: 400;
   font-size: 20px; }
   .navbar-dark .navbar-nav > li > a:hover, .navbar-dark .navbar-nav > li.dropdown > a:hover {
-    background-color: #5C7C35;
+    background-color: #664B8C;
     color: #ffffff;
     text-decoration: Underline; }
   .navbar-dark .navbar-nav > li > a:focus, .navbar-dark .navbar-nav > li.dropdown > a:focus {
-    background-color: #5C7C35;
+    background-color: #664B8C;
     color: #ffffff;
     text-decoration: Underline; }
   .navbar-dark .navbar-nav > li > a:focus-visible, .navbar-dark .navbar-nav > li.dropdown > a:focus-visible {
-    background-color: #5C7C35;
+    background-color: #664B8C;
     color: #ffffff;
     text-decoration: Underline; }
 
 .navbar-dark .navbar-nav a.show, .navbar-dark .navbar-nav a.dropdown-toggle.show {
   color: #ffffff;
-  background-color: #5C7C35;
+  background-color: #664B8C;
   text-decoration: Underline; }
   .navbar-dark .navbar-nav a.show:hover, .navbar-dark .navbar-nav a.dropdown-toggle.show:hover {
     color: #ffffff;
-    background-color: #5C7C35;
+    background-color: #664B8C;
     text-decoration: Underline; }
   .navbar-dark .navbar-nav a.show:focus, .navbar-dark .navbar-nav a.dropdown-toggle.show:focus {
     color: #ffffff;
-    background-color: #5C7C35;
+    background-color: #664B8C;
     text-decoration: Underline; }
 
 .navbar-dark .navbar-nav .show.dropdown-menu {
-  background-color: #5C7C35;
+  background-color: #664B8C;
   text-decoration: none; }
   .navbar-dark .navbar-nav .show.dropdown-menu > li > a {
     color: #ffffff;
     text-decoration: none; }
     .navbar-dark .navbar-nav .show.dropdown-menu > li > a:hover {
       background-color: #ffffff;
-      color: #5C7C35;
+      color: #664B8C;
       text-decoration: Underline; }
     .navbar-dark .navbar-nav .show.dropdown-menu > li > a:focus {
       background-color: #ffffff;
-      color: #5C7C35;
+      color: #664B8C;
       text-decoration: Underline; }
   .navbar-dark .navbar-nav .show.dropdown-menu > .active > a {
     background-color: #ffffff;
-    color: #5C7C35;
+    color: #664B8C;
     text-decoration: Underline; }
     .navbar-dark .navbar-nav .show.dropdown-menu > .active > a:hover {
       background-color: #ffffff;
-      color: #5C7C35;
+      color: #664B8C;
       text-decoration: Underline; }
     .navbar-dark .navbar-nav .show.dropdown-menu > .active > a:focus {
       background-color: #ffffff;
-      color: #5C7C35;
+      color: #664B8C;
       text-decoration: Underline; }
 
 .nav > li > a {
@@ -335,10 +335,10 @@ footer {
     max-width: 1320px; } }
 
 .sectionPrimaryColor {
-  background-color: #8AB458;
-  color: #000000; }
+  background-color: #8764B8;
+  color: #ffffff; }
   .sectionPrimaryColor h1, .sectionPrimaryColor h2, .sectionPrimaryColor h3, .sectionPrimaryColor h4, .sectionPrimaryColor h5, .sectionPrimaryColor h6, .sectionPrimaryColor p, .sectionPrimaryColor a {
-    color: #000000; }
+    color: #ffffff; }
   .sectionPrimaryColor .crmEntityFormView h1, .sectionPrimaryColor .crmEntityFormView h2, .sectionPrimaryColor .crmEntityFormView h3, .sectionPrimaryColor .crmEntityFormView h4, .sectionPrimaryColor .crmEntityFormView h5, .sectionPrimaryColor .crmEntityFormView h6, .sectionPrimaryColor .crmEntityFormView p, .sectionPrimaryColor .crmEntityFormView a {
     color: #000000; }
   .sectionPrimaryColor .entitylist h1, .sectionPrimaryColor .entitylist h2, .sectionPrimaryColor .entitylist h3, .sectionPrimaryColor .entitylist h4, .sectionPrimaryColor .entitylist h5, .sectionPrimaryColor .entitylist h6, .sectionPrimaryColor .entitylist p, .sectionPrimaryColor .entitylist a {
@@ -351,14 +351,14 @@ a:not(.btn) {
 
 a,
 .a {
-  color: #5C7C35;
+  color: #664B8C;
   font-family: Arial;
   font-weight: 400;
   font-size: 14px; }
   a:hover, a:focus,
 .a:hover,
 .a:focus {
-    color: #43631C; }
+    color: #4D3273; }
 
 a[disabled] {
   color: #A19F9D;
@@ -373,21 +373,21 @@ button[disabled] {
 .btn-secondary.dropdown-toggle.show {
   color: #FFFFFF;
   background-color: #e6e6e6;
-  border-color: #5C7C35; }
+  border-color: #664B8C; }
 
 .btn-default.dropdown-toggle.show {
   color: #FFFFFF;
   background-color: #e6e6e6;
-  border-color: #5C7C35; }
+  border-color: #664B8C; }
 
 .btn-primary.dropdown-toggle.show {
   color: #ffffff;
-  background-color: #5C7C35;
-  border-color: #5C7C35; }
+  background-color: #664B8C;
+  border-color: #664B8C; }
   .btn-primary.dropdown-toggle.show:hover, .btn-primary.dropdown-toggle.show:focus, .btn-primary.dropdown-toggle.show.focus {
     color: #FFFFFF;
-    background-color: #43631C;
-    border-color: #5e8b27; }
+    background-color: #4D3273;
+    border-color: #654197; }
 
 .crmEntityFormView, .entitylist, .modal-content, .popover-content {
   background-color: #FFFFFF;
@@ -515,7 +515,7 @@ input {
   background: #f9f9f9 !important; }
 
 .msos-selecteditems-toggle {
-  color: #8AB458 !important; }
+  color: #8764B8 !important; }
 
 h1,
 .h1,
@@ -530,7 +530,7 @@ h1 p {
   font-family: Arial;
   font-weight: 400;
   font-size: 40px;
-  color: #323130;
+  color: #191817;
   margin-left: 0px;
   margin-right: 0px; }
 
@@ -543,7 +543,7 @@ h2 p {
   font-family: Arial;
   font-weight: 400;
   font-size: 36px;
-  color: #323130; }
+  color: #191817; }
 
 h3,
 .h3,
@@ -553,7 +553,7 @@ h3,
   font-family: Arial;
   font-weight: 400;
   font-size: 24px;
-  color: #323130; }
+  color: #191817; }
 
 h4,
 .h4,
@@ -562,14 +562,14 @@ h4,
   font-family: Arial;
   font-weight: 700;
   font-size: 24px;
-  color: #323130; }
+  color: #191817; }
 
 h5,
 .h5 {
   font-family: Arial;
   font-weight: 700;
   font-size: 14px;
-  color: #323130; }
+  color: #191817; }
 
 p,
 .p,
@@ -580,13 +580,13 @@ p.form-text span {
   font-family: Arial;
   font-weight: 400;
   font-size: 20px;
-  color: #323130; }
+  color: #191817; }
 
 .p2 {
   font-family: Arial;
   font-weight: 400;
   font-size: 16px;
-  color: #323130; }
+  color: #191817; }
 
 .button1 {
   color: #FFFFFF;
@@ -594,7 +594,7 @@ p.form-text span {
   font-family: Arial;
   font-weight: 600;
   font-size: 14px;
-  border-color: #5C7C35;
+  border-color: #664B8C;
   padding: 6px 20px;
   width: fit-content;
   border-style: solid;
@@ -602,27 +602,27 @@ p.form-text span {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #5C7C35; }
+  background-color: #664B8C; }
   .button1:hover {
     color: #FFFFFF;
-    background-color: #43631C;
-    border-color: #43631C; }
+    background-color: #4D3273;
+    border-color: #4D3273; }
   .button1:active, .button1.active {
     color: #FFFFFF !important;
-    background-color: #43631C !important;
-    border-color: #43631C !important; }
+    background-color: #4D3273 !important;
+    border-color: #4D3273 !important; }
   .button1:focus, .button1.focus, .button1:focus-visible {
     color: #FFFFFF;
-    background-color: #43631C;
-    border-color: #43631C; }
+    background-color: #4D3273;
+    border-color: #4D3273; }
 
 .button2, .btn-secondary, .btn-default {
-  color: #5C7C35;
+  color: #664B8C;
   border-radius: 2px;
   font-family: Arial;
   font-weight: 600;
   font-size: 14px;
-  border-color: #5C7C35;
+  border-color: #664B8C;
   padding: 6px 20px;
   width: fit-content;
   border-style: solid;
@@ -633,16 +633,16 @@ p.form-text span {
   background-color: transparent; }
   .button2:hover, .btn-secondary:hover, .btn-default:hover {
     color: #FFFFFF;
-    background-color: #5C7C35;
-    border-color: #5C7C35; }
+    background-color: #664B8C;
+    border-color: #664B8C; }
   .button2:active, .button2.active, .btn-secondary:active, .btn-secondary.active, .btn-default:active, .btn-default.active {
     color: #FFFFFF !important;
-    background-color: #5C7C35 !important;
-    border-color: #5C7C35 !important; }
+    background-color: #664B8C !important;
+    border-color: #664B8C !important; }
   .button2:focus, .button2.focus, .button2:focus-visible, .btn-secondary:focus, .btn-secondary.focus, .btn-secondary:focus-visible, .btn-default:focus, .btn-default.focus, .btn-default:focus-visible {
     color: #FFFFFF;
-    background-color: #5C7C35;
-    border-color: #5C7C35; }
+    background-color: #664B8C;
+    border-color: #664B8C; }
 
 .static-top.navbar-dark .navbar-brand a p,
 .static-top.navbar-dark .navbar-brand a h1,
@@ -653,14 +653,14 @@ p.form-text span {
 .static-top.navbar-dark .navbar-brand a span {
   display: inline;
   vertical-align: middle;
-  color: #323130; }
+  color: #191817; }
 
 h1.siteTitle,
 .static-top.navbar-dark .navbar-brand a h1.siteTitle,
 .static-top.navbar-dark .navbar-brand a h1.siteTitle > span {
   display: inline;
   vertical-align: middle;
-  color: #323130;
+  color: #191817;
   font-family: Arial;
   font-weight: 400;
   font-size: 30px; }
@@ -668,7 +668,7 @@ h1.siteTitle,
 p.smallText {
   display: inline;
   vertical-align: middle;
-  color: #323130;
+  color: #191817;
   font-family: Arial;
   font-weight: 400;
   font-size: 16px; }
@@ -745,14 +745,14 @@ a.anchor-hover-text-decoration-underline:hover {
   text-decoration: none;
   display: block;
   width: auto;
-  background-color: #5C7C35;
+  background-color: #664B8C;
   color: #ffffff; }
 
 .dropdown-menu > .active > a, .dropdown-menu > .active > a:hover, .dropdown-menu > .active > a:focus {
   text-decoration: none;
   outline: 0;
   width: auto;
-  background-color: #5C7C35;
+  background-color: #664B8C;
   color: #ffffff; }
 
 .dropdown-menu > li > a {
@@ -774,7 +774,7 @@ h4, .h4, h5, .h5, h6, .h6 {
   margin-bottom: 10.5px; }
 
 a.nav-link[role="tab"]:not(.active) {
-  color: #5C7C35;
+  color: #664B8C;
   font-family: Arial;
   font-weight: 400;
   font-size: 14px; }

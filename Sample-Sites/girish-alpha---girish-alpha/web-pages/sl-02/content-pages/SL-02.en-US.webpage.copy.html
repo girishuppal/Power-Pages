@@ -1,6 +1,6 @@
 <div class="row sectionBlockLayout text-start" style="min-height: auto; padding: 8px;">
 
-  
+
   <p> HTML Code here ...</p>
   <div>
     <button id="b1">Hello JS B1 !</button>
@@ -9,9 +9,35 @@
   <div>
     <button id="b2" onclick="test2()">Hello JS B2 !</button>
   </div>
- <hr>
+  <hr>
   <div>
-    <button id="b3" onclick="getAPIExample()">Hello JS B2 !</button>
+    <button id="b3" onclick="test3()">Hello JS B3 !</button>
+  </div>
+
+  <hr>
+
+  <div>
+    <button id="b4">Hello JS B4 !</button>
+    <p id="placeholder1"> some text</p>
+  </div>
+
+  <hr>
+  <div>
+    <i>Liquid Code</i>
+
+    {% assign inputData = '{"tournament":"IPL","century":5}' %}
+
+    {% serverlogic output: result, name: 'sl-liquid', operation: 'liquidDemo', input: inputData %}
+
+
+    {% if result.success %}
+    <p>Tournament: {{ result.data.tournament | escape }}</p>
+    <p>Century: {{ result.data.century | escape }}</p>
+    <p>My Variable: {{ result.data.myVariable | escape }}</p>
+    {% else %}
+    <p>The server logic execution failed.</p>
+    {% endif %}
+
   </div>
 
 

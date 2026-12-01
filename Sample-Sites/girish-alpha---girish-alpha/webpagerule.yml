@@ -14,3 +14,10 @@
   - dfb8ecec-9c07-4331-9264-78902f53b053
   adx_webpageaccesscontrolruleid: 73e99b33-8f19-4edc-94f7-e8b4dd619bdd
   adx_webpageid: e93f5078-749f-4507-907d-c1d68e290483
+- adx_name: Restrict Read on SL
+  adx_right: 2
+  adx_scope: 1
+  adx_webpageaccesscontrolrule_webrole:
+  - b2435a1c-2ab8-460b-8b5a-0ae5d9440c30
+  adx_webpageaccesscontrolruleid: d1ad0548-e901-4d69-d2f3-af12bd2c5d6c
+  adx_webpageid: 94ed6e3d-d792-bb38-3ee8-8d0d08c40a05

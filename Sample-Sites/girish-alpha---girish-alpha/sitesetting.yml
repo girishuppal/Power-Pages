@@ -4,6 +4,9 @@
   adx_sitesettingid: 05489b5f-95d8-f111-84e8-7c1e522b2811
   adx_source: 0
   adx_value: '*'
+- adx_name: ContentDeliveryNetwork/WebPages
+  adx_sitesettingid: 077d1aae-56bc-493e-863c-31b64854fe3f
+  adx_value: '["1621730d-f70a-6b1b-c5cb-376e38e3c94f","7a003a51-f845-6403-f29a-8d095a41e8c2","e93f5078-749f-4507-907d-c1d68e290483"]'
 - adx_description: Enables or disables Azure AD as an external identity provider. By default, it is set to true.
   adx_name: Authentication/Registration/AzureADLoginEnabled
   adx_sitesettingid: 086a9824-0542-442c-9217-d4db4405b50d
@@ -44,6 +47,10 @@
   adx_sitesettingid: 39986080-5fd3-f111-84e8-7c1e522b2811
   adx_source: 0
   adx_value: True
+- adx_name: Webapi/Enabled
+  adx_sitesettingid: 3acbfcac-04db-f111-84e7-7c1e522b2811
+  adx_source: 0
+  adx_value: true
 - adx_description: 'The amount of time the Authentication/LoginThrottling/MaxInvaildAttemptsFromIPAddress are to be within before the IP address has to wait Authentication/LoginThrottling/IpAddressTimeoutTimeSpan. Default: 00:05:00 (5 mins)'
   adx_name: Authentication/LoginThrottling/MaxAttemptsTimeLimitTimeSpan
   adx_sitesettingid: 3d8f112b-57f2-40cc-a7cf-70e624baafd2
@@ -64,6 +71,10 @@
   adx_value: False
 - adx_name: Authentication/OpenAuth/Twitter/ConsumerKey
   adx_sitesettingid: 49f56e16-e4ec-49a8-9284-f04178ec8579
+- adx_name: ContentDeliveryNetwork/FileExtensions
+  adx_sitesettingid: 4b9ba3c9-01e2-f111-84e9-00224898f0b4
+  adx_source: 0
+  adx_value: css,js,ico,jpg,jpeg,svg,txt
 - adx_description: A true or false value. If set to true, the Last Successful Login field on the portal user’s contact will be updated with the date and time when they successfully signed in.
   adx_name: Authentication/LoginTrackingEnabled
   adx_sitesettingid: 4d83a104-7c07-4d35-a079-53734ecb74b1

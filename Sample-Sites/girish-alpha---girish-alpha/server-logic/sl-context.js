@@ -10,24 +10,38 @@ function getLiquidStuffs() {
 function get() {
     try {
 
+        let varUser = Server.User.contactid;
         let varFullName = Server.User.fullname;
         let varPrimaryDomain = Server.Website.adx_primarydomain;
+
+        let varActivityId = Server.Context.ActivityId;
+        let varBody = Server.Context.Body;
         let varFunctionName = Server.Context.FunctionName;
+        let varAuthorization = Server.Context.Headers;
         let varHttpMethod = Server.Context.HttpMethod;
+        //let varInput = Server.Context.Input;
+        let varQueryParameter = Server.Context.QueryParameters["id"];
         let varHeaders = Server.Context.Headers;
         let varServerLogicName = Server.Context.ServerLogicName;
-        let varActivityId =  Server.Context.ActivityId;
-        let varInput =  Server.Context.Input;
         let varUrl = Server.Context.Url;
-        let varBody = Server.Context.Body;
-        let varId = Server.Context.QueryParameters["id"];
-        let varUser = Server.User.contactid;
-        let auth = Server.Context.Headers["Authorization"];        
+        let header1 = Server.Context.Headers["X-SITE-DEPLOYMENT-ID"];
+        let header2 = Server.Context.Headers["X-Forwarded-TlsVersion"];
 
-        //return JSON.stringify({ status: 'success', method: 'GET', fullname: varFullName, domain: varPrimaryDomain, functionname: varFunctionName, httpmethod: varHttpMethod, headers: varHeaders });
-        // return JSON.stringify({headers: varheaders})
-        // return JSON.stringify({body: varBody})
-        //return JSON.stringify({ activityId: varActivityId })
+        return JSON.stringify({
+            activityId: varActivityId,
+            body: varBody,
+            functionName: varFunctionName,
+            httpMethod: varHttpMethod,
+            //input: varInput,
+            queryParameter: varQueryParameter,
+            serverLogicName: varServerLogicName,
+            url: varUrl,
+            header1: header1,
+            header2: header2,
+            authorization: varAuthorization,
+            header: varHeaders           
+        })
+
         return JSON.stringify({ auth0: auth });
 
     }

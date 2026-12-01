@@ -1,0 +1,25 @@
+<div class="row sectionBlockLayout text-start"
+  style="display: flex; flex-wrap: wrap; margin: 0px; min-height: auto; padding: 8px;">
+  <div>
+
+    <div class="grid-container p-5" >
+      <div class="column">Entity Name: <input type="text" id="entity" value="contacts" /> </div>
+      <div class="column">ID: <input type="text" id="id" value="35f44122-c16d-f011-b4cc-002248970bd2" /> </div>
+      <div class="column">Name: <input type="text" id="name" value="Joseph" /> </div>
+      <div class="column">Rowdata: <input type="text" id="rowdata" value="{ firstname: 'Tomato', lastname: 'Tracey', emailaddress1: 'Tomtracey@contoso.com', telephone1: '555-123-4567' }" /> </div>
+      <div class="column">Parameter: <input type="text" id="param" value="$select=fullname" /> </div>
+    </div>
+
+
+    <div class="grid-container p-5">
+      <div class="column1"><button id="b1" onclick="retrieve()">Retrieve</button> </div>
+      <div class="column1"><button id="b1" onclick="retrieveMultiple()">Retrieve Multiple</button> </div>
+      <div class="column1"><button id="b2" onclick="create()">Add</button> </div>
+      <div class="column1"><button id="b3" onclick="putupdate()">Update</button> </div>
+      <div class="column1"><button id="b4" onclick="deleteRecord()">Delete</button> </div>
+      <div class="column1"><button id="b5" onclick="callCF()">Cloud Flow</button> </div>
+      <div class="column1"><button id="b6" onclick="callAF()">Azure Func Call</button> </div>
+    </div>
+
+  </div>
+</div>

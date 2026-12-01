@@ -36,3 +36,8 @@ adx_serverlogic_adx_webrole:
   DisplayName: $RELATIONSHIP$adx_serverlogic:ce16cc53-97d8-f111-84e8-7c1e522b2811:adx_webrole
   CheckSum: 
   IsDeleted: true
+annotation:
+- RecordId: d5843c76-d1d1-f111-a05b-7c1e522b2811
+  DisplayName: portalbasictheme.css
+  CheckSum: 
+  IsDeleted: true
