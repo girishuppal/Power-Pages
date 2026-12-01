@@ -1,7 +1,7 @@
 async function get(){
 
     let url = "https://alpha-bmecdac4cshadva7.australiaeast-01.azurewebsites.net/api/beta";
-    let key = "1jjO5tVjMqvT_V2ExfojuU4f6Q1lfYr4lNjXK2mc_TsAAzFu0GzmQA==";
+    let key = "1jjO5tVjMqvT_V2ExfojuU4f6Q1lfYr4lNjXK2GzmQA==";
     let payload = JSON.stringify({ name: "John" });
     let endpoint = `${url}?code=${key}`;
 

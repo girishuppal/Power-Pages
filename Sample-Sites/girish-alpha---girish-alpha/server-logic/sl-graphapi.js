@@ -1,6 +1,6 @@
-const CLIENT_ID = "1572b695-fc98-401e-8be0-14d14e8cbe48";
-const CLIENT_SECRET = ".js8Q~asaUCW~spCFlJ4Evr7XsI1SjxkofW3JaxL";
-const TENANT_ID = "5753df43-8549-4282-9065-4ba74eec45fb";
+const CLIENT_ID = "1572b695-fc98-401e-8be0-14d14e8c";
+const CLIENT_SECRET = ".js8Q~asaUCW~spCFlJ4Evr7XsI1SjxkofW3";
+const TENANT_ID = "5753df43-8549-4282-9065-4ba74eec45";
 const HOSTNAME = "girishmvp.sharepoint.com";
 const SITE_PATH = "/sites/Australia";
 
